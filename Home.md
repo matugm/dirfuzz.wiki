@@ -4,8 +4,13 @@ Downloading:
 
 git://github.com/matugm/dirfuzz.git
 
+Installing gems:
+
+gem install gem_name
+
 Updating:
 
 git pull
 
-Remember that you are using a dev version, you can submit bugs in the issues tab, you can also contact me at matugm @ gmail com
+If it stops working properly after an update you can try to grab an older verion from the Downloads tab.
+You can submit bugs in the issues tab, you can also contact me at matugm @ gmail com
