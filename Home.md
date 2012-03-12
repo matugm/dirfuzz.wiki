@@ -1,14 +1,15 @@
 Welcome to the dirfuzz wiki!
 
-Downloading:
+
+##Downloading:
 
 git://github.com/matugm/dirfuzz.git
 
-Installing gems:
+##Installing gems:
 
 gem install gem_name
 
-Updating:
+##Updating:
 
 git pull
 
