@@ -1,17 +1,17 @@
 Welcome to the dirfuzz wiki!
 
 
-##Downloading:
+## Downloading:
 
-git://github.com/matugm/dirfuzz.git
+`git clone git://github.com/matugm/dirfuzz.git`
 
-##Installing gems:
+## Installing gems:
 
-gem install gem_name
+`gem install gem_name`
 
-##Updating:
+## Updating:
 
-git pull
+`git pull`
 
 If it stops working properly after an update you can try to grab an older verion from the Downloads tab.
 You can submit bugs in the issues tab, you can also contact me at matugm @ gmail com
